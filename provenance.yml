@@ -74,6 +74,9 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/johnson-controls-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -158,7 +161,7 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -227,6 +230,12 @@ artifacts:
   kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/johnson-controls-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -283,9 +292,42 @@ artifacts:
   openapi/johnson-controls-time-series-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/johnson-controls-activities-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/johnson-controls-alarms-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/johnson-controls-audits-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/johnson-controls-authentication-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/johnson-controls-equipment-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/johnson-controls-metasys-overlay.yaml:
     method: unknown
     evidence: no authorship recorded
+  overlays/johnson-controls-network-devices-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/johnson-controls-objects-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/johnson-controls-schemas-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/johnson-controls-spaces-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/johnson-controls-streaming-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/johnson-controls-time-series-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/johnson-controls-packages.yml:
     method: searched
     evidence: declared in the artifact
